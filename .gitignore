@@ -1,0 +1,15 @@
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+resultados/
+
+# Bancos gerados em runtime
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+
+# macOS / bytecode
+**/.DS_Store
+**/*.py[cod]

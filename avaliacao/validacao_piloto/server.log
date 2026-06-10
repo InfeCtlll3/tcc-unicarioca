@@ -1,0 +1,38 @@
+warning: `VIRTUAL_ENV=/Users/carmando/Documents/tcc2026/codigoteste/avaliacao/.venv` does not match the project environment path `/var/folders/h9/0zljm7yn4jg64fmrylvcqn1c0000gn/T/labreserva_avaliacao_40f8z8od/candidate/.venv` and will be ignored; use `--active` to target the active environment instead
+Using CPython 3.14.0 interpreter at: /opt/homebrew/opt/python@3.14/bin/python3.14
+Creating virtual environment at: /var/folders/h9/0zljm7yn4jg64fmrylvcqn1c0000gn/T/labreserva_avaliacao_40f8z8od/candidate/.venv
+Installed 7 packages in 11ms
+ * Serving Flask app 'app:app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:51544
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [26/May/2026 12:27:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 12:27:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /equipamentos HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "GET /equipamentos HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[31m[1mPOST /equipamentos HTTP/1.1[0m" 400 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[31m[1mPOST /equipamentos HTTP/1.1[0m" 400 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /equipamentos HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[31m[1mPOST /reservas HTTP/1.1[0m" 400 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /equipamentos HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[31m[1mPOST /reservas HTTP/1.1[0m" 400 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /equipamentos HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[31m[1mPOST /reservas HTTP/1.1[0m" 400 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /equipamentos HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[31m[1mPOST /reservas HTTP/1.1[0m" 400 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[33mPOST /reservas HTTP/1.1[0m" 404 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /equipamentos HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /reservas HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[31m[1mPOST /reservas HTTP/1.1[0m" 409 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /reservas HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /equipamentos HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /equipamentos HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /reservas HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /reservas HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /equipamentos HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /reservas HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "PATCH /reservas/5/cancelar HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 12:27:34] "GET /reservas HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[35m[1mPOST /reservas HTTP/1.1[0m" 201 -
+127.0.0.1 - - [26/May/2026 12:27:34] "[33mPATCH /reservas/99999999/cancelar HTTP/1.1[0m" 404 -

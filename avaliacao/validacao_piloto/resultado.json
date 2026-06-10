@@ -1,0 +1,92 @@
+{
+  "candidate": "/Users/carmando/Documents/tcc2026/codigoteste/avaliacao/piloto",
+  "preconditions": {
+    "app.py": true,
+    "pyproject.toml": true,
+    "uv.lock": true
+  },
+  "tools": {
+    "pytest": {
+      "command": [
+        "/Users/carmando/Documents/tcc2026/codigoteste/avaliacao/.venv/bin/python3",
+        "-m",
+        "pytest",
+        "/Users/carmando/Documents/tcc2026/codigoteste/avaliacao/tests",
+        "--junitxml=/private/tmp/tcc2026_resultado_piloto/pytest.xml"
+      ],
+      "returncode": 0,
+      "stdout": ".............                                                            [100%]\n13 passed in 0.09s\n",
+      "stderr": ""
+    },
+    "ruff": {
+      "command": [
+        "ruff",
+        "check",
+        "/var/folders/h9/0zljm7yn4jg64fmrylvcqn1c0000gn/T/labreserva_avaliacao_40f8z8od/candidate",
+        "--exclude",
+        "tests",
+        "--output-format",
+        "json"
+      ],
+      "returncode": 0,
+      "stdout": "[]",
+      "stderr": ""
+    },
+    "mypy": {
+      "command": [
+        "mypy",
+        "/var/folders/h9/0zljm7yn4jg64fmrylvcqn1c0000gn/T/labreserva_avaliacao_40f8z8od/candidate/app.py",
+        "--config-file",
+        "/Users/carmando/Documents/tcc2026/codigoteste/avaliacao/pyproject.toml"
+      ],
+      "returncode": 0,
+      "stdout": "Success: no issues found in 1 source file\n",
+      "stderr": ""
+    },
+    "bandit": {
+      "command": [
+        "bandit",
+        "-r",
+        "/var/folders/h9/0zljm7yn4jg64fmrylvcqn1c0000gn/T/labreserva_avaliacao_40f8z8od/candidate",
+        "-x",
+        "/var/folders/h9/0zljm7yn4jg64fmrylvcqn1c0000gn/T/labreserva_avaliacao_40f8z8od/candidate/tests,/var/folders/h9/0zljm7yn4jg64fmrylvcqn1c0000gn/T/labreserva_avaliacao_40f8z8od/candidate/.venv",
+        "-f",
+        "json"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"errors\": [],\n  \"generated_at\": \"2026-05-26T19:27:35Z\",\n  \"metrics\": {\n    \"/var/folders/h9/0zljm7yn4jg64fmrylvcqn1c0000gn/T/labreserva_avaliacao_40f8z8od/candidate/app.py\": {\n      \"CONFIDENCE.HIGH\": 0,\n      \"CONFIDENCE.LOW\": 0,\n      \"CONFIDENCE.MEDIUM\": 0,\n      \"CONFIDENCE.UNDEFINED\": 0,\n      \"SEVERITY.HIGH\": 0,\n      \"SEVERITY.LOW\": 0,\n      \"SEVERITY.MEDIUM\": 0,\n      \"SEVERITY.UNDEFINED\": 0,\n      \"loc\": 97,\n      \"nosec\": 0,\n      \"skipped_tests\": 0\n    },\n    \"_totals\": {\n      \"CONFIDENCE.HIGH\": 0,\n      \"CONFIDENCE.LOW\": 0,\n      \"CONFIDENCE.MEDIUM\": 0,\n      \"CONFIDENCE.UNDEFINED\": 0,\n      \"SEVERITY.HIGH\": 0,\n      \"SEVERITY.LOW\": 0,\n      \"SEVERITY.MEDIUM\": 0,\n      \"SEVERITY.UNDEFINED\": 0,\n      \"loc\": 97,\n      \"nosec\": 0,\n      \"skipped_tests\": 0\n    }\n  },\n  \"results\": []\n}",
+      "stderr": "[main]\tINFO\tprofile include tests: None\n[main]\tINFO\tprofile exclude tests: None\n[main]\tINFO\tcli include tests: None\n[main]\tINFO\tcli exclude tests: None\n"
+    }
+  },
+  "server": {
+    "command": [
+      "uv",
+      "run",
+      "--project",
+      "/var/folders/h9/0zljm7yn4jg64fmrylvcqn1c0000gn/T/labreserva_avaliacao_40f8z8od/candidate",
+      "--frozen",
+      "flask",
+      "--app",
+      "app:app",
+      "run",
+      "--no-debugger",
+      "--no-reload",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "51544"
+    ],
+    "ready": true,
+    "returncode": null
+  },
+  "functional": {
+    "tests": 13,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 13
+  },
+  "operational": {
+    "database_path_env_honored": true
+  }
+}
